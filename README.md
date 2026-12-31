@@ -10,7 +10,7 @@ AI Agent부터 Machine Learning & XAI까지,<br>
 
 <br>
 
-[**Portfolio ↗**](https://jonyeoke.vercel.app/) &nbsp;·&nbsp; [jonghyeoklee0703@gmail.com](mailto:jonghyeoklee0703@gmail.com)
+[**Portfolio ↗**](https://jonyeoke.vercel.app/) &nbsp;·&nbsp; [jonyeoklee@gmail.com](mailto:jonyeoklee@gmail.com)
 
 </div>
 
